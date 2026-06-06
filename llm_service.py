@@ -3,7 +3,7 @@ from openai import OpenAI
 # הגדרת הלקוח - כאן בחרתי ב-DeepSeek כדוגמה בגלל ההתאמה שלו לקוד.
 # אם תרצה לעבור ל-OpenAI (ChatGPT), פשוט תמחק את שורת ה-base_url ותחליף את המפתח.
 client = OpenAI(
-    api_key="sk-373d7d2efd0f47cc836c6fd52c697cc6",
+    api_key="PUT YOUR KEY HERE",
     base_url="https://api.deepseek.com"
 )
 
